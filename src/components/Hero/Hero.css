@@ -1,0 +1,49 @@
+.hero {
+  background-color: #121220;
+  color: #e0e0e0;
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.hero-content h1, .hero-content h2, .hero-content p {
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.hero-content h1:hover, .hero-content h2:hover, .hero-content p:hover {
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero-content h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #00aaff;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+}
+
+.cta-button {
+  background-color: #00aaff;
+  color: #fff;
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 15px rgba(0, 170, 255, 0.4);
+}
+
+.cta-button:hover {
+  background-color: #0099e6;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(0, 170, 255, 0.6);
+}
